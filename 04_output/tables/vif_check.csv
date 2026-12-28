@@ -1,0 +1,37 @@
+model,regressor,vif,one_over_vif
+"(1) Distributed lag, original form","Shock, month t",1.02,0.983670
+"(1) Distributed lag, original form","Shock, t−1",1.02,0.982005
+"(1) Distributed lag, original form","Shock, t−2",1.02,0.982581
+"(1) Distributed lag, original form","Shock, t−3",1.02,0.980407
+"(1) Distributed lag, original form","Shock, t−4",1.01,0.985485
+"(1) Distributed lag, original form","Shock, t−5",1.02,0.985216
+"(1) Distributed lag, original form","Shock, t−6",1.01,0.987832
+"(1) Distributed lag, original form","Shock, t−7",1.01,0.985422
+"(1) Distributed lag, original form","Shock, t−8",1.01,0.986672
+"(1) Distributed lag, original form","Shock, t−9",1.02,0.981828
+"(1) Distributed lag, original form","Shock, t−10",1.02,0.983445
+"(1) Distributed lag, original form","Shock, t−11",1.02,0.984415
+"(1) Distributed lag, original form","Shock, t−12",1.02,0.982503
+"(1) Distributed lag, original form",Mean VIF,1.02,
+"(2) Distributed lag, cumulative form","ΔShock, t",2.05,0.486745
+"(2) Distributed lag, cumulative form","ΔShock, t−1",4.20,0.237920
+"(2) Distributed lag, cumulative form","ΔShock, t−2",6.53,0.153145
+"(2) Distributed lag, cumulative form","ΔShock, t−3",9.17,0.109072
+"(2) Distributed lag, cumulative form","ΔShock, t−4",11.92,0.083891
+"(2) Distributed lag, cumulative form","ΔShock, t−5",14.47,0.069131
+"(2) Distributed lag, cumulative form","ΔShock, t−6",17.05,0.058655
+"(2) Distributed lag, cumulative form","ΔShock, t−7",19.78,0.050552
+"(2) Distributed lag, cumulative form","ΔShock, t−8",23.00,0.043470
+"(2) Distributed lag, cumulative form","ΔShock, t−9",26.43,0.037839
+"(2) Distributed lag, cumulative form","ΔShock, t−10",29.48,0.033925
+"(2) Distributed lag, cumulative form","ΔShock, t−11",32.47,0.030796
+"(2) Distributed lag, cumulative form","Shock, t−12",17.97,0.055644
+"(2) Distributed lag, cumulative form",Mean VIF,16.50,
+(3) OLS with controls (Table 1),Δ gas spending,1.14,0.876731
+(3) OLS with controls (Table 1),L. Δ non-gas spending,1.10,0.910188
+(3) OLS with controls (Table 1),L. unemployment,2.16,0.462604
+(3) OLS with controls (Table 1),L. Fed funds rate,1.60,0.625657
+(3) OLS with controls (Table 1),L. core inflation,1.25,0.800816
+(3) OLS with controls (Table 1),L. VIX,1.29,0.775359
+(3) OLS with controls (Table 1),COVID indicator,1.13,0.882236
+(3) OLS with controls (Table 1),Mean VIF,1.38,

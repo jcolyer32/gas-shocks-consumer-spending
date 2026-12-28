@@ -51,6 +51,7 @@ Instead, I use **surprise OPEC production announcements** (Mori & Peersman's upd
 - **Robustness:** IV local projections with first-stage F by horizon, a reduced form, and channel checks (Fed funds rate, core inflation, VIX).
 - **Extension:** weekly card spending in the lowest- versus highest-income ZIP codes (Opportunity Insights).
 - **Sample and errors:** monthly, 2000–2025, with pandemic months (March 2020–December 2021) excluded. Newey-West standard errors.
+- **Multicollinearity check:** VIFs for the 13 shock lags are 1.01–1.02 (mean 1.02), and the controls in Table 1 reach at most 2.16 (mean 1.38). The cumulative form's higher VIFs (mean 16.5) are mechanical: it's the same regression rewritten, so inference is identical. See [04_output/tables/vif_check.png](04_output/tables/vif_check.png).
 
 ## Repository structure
 
@@ -59,10 +60,10 @@ Instead, I use **surprise OPEC production announcements** (Mori & Peersman's upd
   raw/        source files as downloaded (FRED, BEA, EIA, BLS, Opportunity Insights, shock series)
   clean/      partA_monthly.csv (national monthly), partB_weekly.csv (ZIP-income weekly)
 03_code/
-  stata/      AM_Stata_Code.do: every table and estimate, Steps 1–10
+  stata/      AM_Stata_Code.do: every table and estimate, Steps 1–11
 04_output/
   figures/    fig1_cumulative_response.png
-  tables/     Stata etable exports (Tables 1–11)
+  tables/     Stata etable exports (Tables 1–11), VIF check (vif_check.png, .csv)
 05_memo_slides/
   memo (PDF), slides (PDF and PPTX)
 ```
