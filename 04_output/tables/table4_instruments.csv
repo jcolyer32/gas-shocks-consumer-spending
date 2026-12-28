@@ -1,0 +1,6 @@
+Table 4,News shock,Brent,Both
+Non-gas $ per extra gas $,-0.121,2.149,1.796
+,(0.336),(1.343),(1.166)
+First-stage F,65.5,144.3,69.7
+Overidentification test,,,"χ²(1) = 2.53, p = 0.11"
+Observations,310,310,310

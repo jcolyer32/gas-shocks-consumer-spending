@@ -28,6 +28,7 @@ When a surprise OPEC announcement pushes gasoline prices up, households spend mo
 
 - **Memo (PDF):** [05_memo_slides/AM_Final_Project_Memo_Colyer_F26.pdf](05_memo_slides/AM_Final_Project_Memo_Colyer_F26.pdf)
 - **Slides (PDF):** [05_memo_slides/AM_Gas_Prices_Consumer_Spending_Colyer_F26.pdf](05_memo_slides/AM_Gas_Prices_Consumer_Spending_Colyer_F26.pdf)
+- **All results tables (view in browser):** [04_output/tables](04_output/tables/README.md)
 - **Stata code:** [03_code/stata/AM_Stata_Code.do](03_code/stata/AM_Stata_Code.do)
 
 ## Identification
@@ -63,7 +64,7 @@ Instead, I use **surprise OPEC production announcements** (Mori & Peersman's upd
   stata/      AM_Stata_Code.do: every table and estimate, Steps 1–11
 04_output/
   figures/    fig1_cumulative_response.png
-  tables/     Stata etable exports (Tables 1–11), VIF check (vif_check.png, .csv)
+  tables/     README.md (every table, readable in the browser), CSVs, original Stata .docx exports, VIF check
 05_memo_slides/
   memo (PDF), slides (PDF and PPTX)
 ```

@@ -1,0 +1,5 @@
+Table 1,OLS,OLS + controls,IV,IV + controls
+Non-gas $ per extra gas $,2.236,1.799,-0.137,-0.121
+,(1.651),(1.196),(0.260),(0.336)
+First-stage F,—,—,55.1,65.5
+Observations,310,310,310,310

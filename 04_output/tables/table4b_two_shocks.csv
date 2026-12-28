@@ -1,0 +1,6 @@
+Table 4b,"News, 0 mo","BH, 0 mo (to Jun 2026)","BH, 0 mo (2000–25)","Both, 0 mo","News, 3 mo","BH, 3 mo"
+Elasticity of non-gas to gas spending,-0.005,0.019,0.030,-0.007,-0.007,0.013
+,(0.008),(0.013),(0.018),(0.008),(0.008),(0.008)
+First-stage F,85.1,43.1,18.5,42.7,33.9,9.7
+Overidentification test,,,,"χ²(1) = 7.59, p = 0.006",,
+Observations,288,294,288,288,284,290
