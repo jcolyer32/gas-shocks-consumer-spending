@@ -1,7 +1,7 @@
 # Results tables
 
 All estimates from [`03_code/stata/AM_Stata_Code.do`](../../03_code/stata/AM_Stata_Code.do). Standard errors in parentheses; Newey-West (HAC). \* p < 0.05, \*\* p < 0.01.
-Each table is also available as a CSV in this folder (and as the original Stata .docx export).
+Each table is also available as a CSV in this folder.
 
 **Main results:** [Table 8](#table-8) · [Table 11](#table-11) · [Table 9](#table-9) · [Table 10](#table-10) · [Table 6](#table-6)
 

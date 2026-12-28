@@ -64,7 +64,7 @@ Instead, I use **surprise OPEC production announcements** (Mori & Peersman's upd
   stata/      AM_Stata_Code.do: every table and estimate, Steps 1–11
 04_output/
   figures/    fig1_cumulative_response.png
-  tables/     README.md (every table, readable in the browser), CSVs, original Stata .docx exports, VIF check
+  tables/     README.md (every table, readable in the browser), a CSV per table, VIF check
 05_memo_slides/
   memo (PDF), slides (PDF and PPTX)
 ```
@@ -73,7 +73,7 @@ Instead, I use **surprise OPEC production announcements** (Mori & Peersman's upd
 
 1. Open `03_code/stata/AM_Stata_Code.do` in Stata (version 17 or later, for `etable`).
 2. Change the `cd` line near the top to the folder where you cloned this repository.
-3. Run the whole file. Tables are written to `04_output/tables/`.
+3. Run the whole file. Stata writes each table to `04_output/tables/` as a .docx (the readable versions in this repo are the CSVs and the tables README).
 
 ## Data sources
 
