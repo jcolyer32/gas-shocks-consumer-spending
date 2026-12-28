@@ -342,3 +342,20 @@ etable, estimates(bh0s bh_clean) keep(g_gas px) mstat(N) column(estimates) shows
 etable, estimates(dl_ng dl_dur dl_nondur dl_serv) mstat(N) column(estimates) showstars showstarsnote ///
     title("Table 11. Cumulative effect of the news shock by spending type (%)") ///
     export("04_output/tables/table11_by_type.docx", replace)	
+	
+* Step 11 VIFs and Multicollinearity Checks	
+*1. Main distributed lag model, original form (13 lags of the shock) VIFs
+regress g_ng L(0/12).news_shock if nopand
+estat vif
+
+*2. Same model in cumulative form
+regress g_ng L(0/11)D.news_shock L12.news_shock if nopand 
+estat vif
+
+*3. OLS with controls (Table 1, column 2)
+regress d_nongas d_gas $controls if sample 
+estat vif
+
+*4. Optional: correlation among controls 
+correlate L.d_nongas L.unrate L.fedfunds L.infl L.vix
+	
